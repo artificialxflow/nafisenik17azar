@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgBlush" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5F8" />
+      <stop offset="100%" stop-color="#FCE7F3" />
+    </linearGradient>
+    <linearGradient id="velvetRose" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BE185D" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="20" fill="url(#bgBlush)" stroke="#D49A89" stroke-width="1.6" />
+  <path d="M21 20L26 24.5L32 16L38 24.5L43 20L40.5 28H23.5L21 20Z" stroke="#D49A89" stroke-width="1.6" stroke-linejoin="round" fill="#D49A89" fill-opacity="0.18" />
+  <circle cx="32" cy="14" r="1.7" fill="#D49A89" />
+  <path d="M32 30.5L44 41L32 51.5L20 41L32 30.5Z" stroke="url(#velvetRose)" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M32 35.5L38 41L32 46.5L26 41L32 35.5Z" fill="#9D174D" fill-opacity="0.18" stroke="#9D174D" stroke-width="1.2" />
+  <circle cx="32" cy="41" r="2.1" fill="#9D174D" />
+</svg>
